@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "John Smith",
+    "email": "john.smith@farm.com",
+    "phone": "123-456-7890",
+    "location": "California",
+    "totalArea": "100 acres"
+  },
+  {
+    "id": 2,
+    "name": "Mary Johnson",
+    "email": "mary.johnson@farm.com",
+    "phone": "098-765-4321",
+    "location": "Texas",
+    "totalArea": "75 acres"
+  },
+  {
+    "id": 3,
+    "name": "Robert Davis",
+    "email": "robert.davis@farm.com",
+    "phone": "555-123-4567",
+    "location": "Iowa",
+    "totalArea": "120 acres"
+  },
+  {
+    "id": 4,
+    "name": "Sarah Wilson",
+    "email": "sarah.wilson@farm.com",
+    "phone": "444-987-6543",
+    "location": "Nebraska",
+    "totalArea": "85 acres"
+  },
+  {
+    "id": 5,
+    "name": "Michael Brown",
+    "email": "michael.brown@farm.com",
+    "phone": "333-555-7777",
+    "location": "Kansas",
+    "totalArea": "95 acres"
+  },
+  {
+    "id": 6,
+    "name": "Lisa Garcia",
+    "email": "lisa.garcia@farm.com",
+    "phone": "222-444-8888",
+    "location": "Illinois",
+    "totalArea": "110 acres"
+  },
+  {
+    "id": 7,
+    "name": "David Martinez",
+    "email": "david.martinez@farm.com",
+    "phone": "111-333-9999",
+    "location": "Wisconsin",
+    "totalArea": "65 acres"
+  },
+  {
+    "id": 8,
+    "name": "Jennifer Lee",
+    "email": "jennifer.lee@farm.com",
+    "phone": "666-222-1111",
+    "location": "Minnesota",
+    "totalArea": "80 acres"
+  },
+  {
+    "id": 9,
+    "name": "James Anderson",
+    "email": "james.anderson@farm.com",
+    "phone": "777-888-2222",
+    "location": "Ohio",
+    "totalArea": "90 acres"
+  },
+  {
+    "id": 10,
+    "name": "Amanda Taylor",
+    "email": "amanda.taylor@farm.com",
+    "phone": "888-999-3333",
+    "location": "Indiana",
+    "totalArea": "70 acres"
+  },
+  {
+    "id": 11,
+    "name": "Kevin White",
+    "email": "kevin.white@farm.com",
+    "phone": "999-111-4444",
+    "location": "Michigan",
+    "totalArea": "105 acres"
+  },
+  {
+    "id": 12,
+    "name": "Nicole Harris",
+    "email": "nicole.harris@farm.com",
+    "phone": "101-202-5555",
+    "location": "Missouri",
+    "totalArea": "60 acres"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Wheat",
+    "season": "Winter",
+    "plantingDate": "2024-11-15",
+    "harvestDate": "2025-04-20",
+    "area": "50 acres",
+    "status": "Growing",
+    "farmer": "John Smith"
+  },
+  {
+    "id": 2,
+    "name": "Rice",
+    "season": "Monsoon",
+    "plantingDate": "2024-06-10",
+    "harvestDate": "2024-10-15",
+    "area": "30 acres",
+    "status": "Harvested",
+    "farmer": "Mary Johnson"
+  },
+  {
+    "id": 3,
+    "name": "Corn",
+    "season": "Summer",
+    "plantingDate": "2024-05-20",
+    "harvestDate": "2024-09-15",
+    "area": "40 acres",
+    "status": "Harvested",
+    "farmer": "Robert Davis"
+  },
+  {
+    "id": 4,
+    "name": "Soybeans",
+    "season": "Summer",
+    "plantingDate": "2024-05-25",
+    "harvestDate": "2024-10-10",
+    "area": "35 acres",
+    "status": "Harvested",
+    "farmer": "Sarah Wilson"
+  },
+  {
+    "id": 5,
+    "name": "Tomatoes",
+    "season": "Spring",
+    "plantingDate": "2024-03-15",
+    "harvestDate": "2024-07-30",
+    "area": "15 acres",
+    "status": "Harvested",
+    "farmer": "Michael Brown"
+  },
+  {
+    "id": 6,
+    "name": "Potatoes",
+    "season": "Spring",
+    "plantingDate": "2024-04-01",
+    "harvestDate": "2024-08-15",
+    "area": "25 acres",
+    "status": "Harvested",
+    "farmer": "Lisa Garcia"
+  },
+  {
+    "id": 7,
+    "name": "Carrots",
+    "season": "Winter",
+    "plantingDate": "2024-12-01",
+    "harvestDate": "2025-03-15",
+    "area": "20 acres",
+    "status": "Growing",
+    "farmer": "David Martinez"
+  },
+  {
+    "id": 8,
+    "name": "Lettuce",
+    "season": "Spring",
+    "plantingDate": "2025-02-15",
+    "harvestDate": "2025-05-01",
+    "area": "10 acres",
+    "status": "Planted",
+    "farmer": "Jennifer Lee"
+  },
+  {
+    "id": 9,
+    "name": "Onions",
+    "season": "Winter",
+    "plantingDate": "2024-11-20",
+    "harvestDate": "2025-04-30",
+    "area": "18 acres",
+    "status": "Growing",
+    "farmer": "James Anderson"
+  },
+  {
+    "id": 10,
+    "name": "Peppers",
+    "season": "Summer",
+    "plantingDate": "2025-03-01",
+    "harvestDate": "2025-08-15",
+    "area": "12 acres",
+    "status": "Planted",
+    "farmer": "Amanda Taylor"
+  },
+  {
+    "id": 11,
+    "name": "Cabbage",
+    "season": "Winter",
+    "plantingDate": "2024-12-10",
+    "harvestDate": "2025-04-05",
+    "area": "22 acres",
+    "status": "Growing",
+    "farmer": "Kevin White"
+  },
+  {
+    "id": 12,
+    "name": "Spinach",
+    "season": "Winter",
+    "plantingDate": "2024-11-30",
+    "harvestDate": "2025-02-28",
+    "area": "8 acres",
+    "status": "Ready",
+    "farmer": "Nicole Harris"
+  }
+]

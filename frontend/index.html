@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agriculture Management System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1><i class="fas fa-seedling"></i> Agriculture Management System</h1>
+                <div class="header-actions">
+                    <button id="refreshBtn" class="btn btn-secondary">
+                        <i class="fas fa-sync-alt"></i> Refresh
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="nav">
+            <button class="nav-btn active" data-section="dashboard">
+                <i class="fas fa-chart-line"></i>
+                <span>Dashboard</span>
+            </button>
+            <button class="nav-btn" data-section="crops">
+                <i class="fas fa-seedling"></i>
+                <span>Crops</span>
+            </button>
+            <button class="nav-btn" data-section="farmers">
+                <i class="fas fa-users"></i>
+                <span>Farmers</span>
+            </button>
+            <button class="nav-btn" data-section="weather">
+                <i class="fas fa-cloud-sun"></i>
+                <span>Weather</span>
+            </button>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main">
+            <!-- Dashboard Section -->
+            <section id="dashboard" class="section active">
+                <h2>Dashboard Overview</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-wheat-awn"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 id="totalCrops">0</h3>
+                            <p>Total Crops</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 id="totalFarmers">0</h3>
+                            <p>Total Farmers</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 id="activeCrops">0</h3>
+                            <p>Active Crops</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-harvest"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 id="harvestedCrops">0</h3>
+                            <p>Harvested</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="dashboard-content">
+                    <div class="recent-activities">
+                        <h3>Recent Activities</h3>
+                        <div id="recentActivities" class="activity-list">
+                            <p>Loading activities...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Crops Section -->
+            <section id="crops" class="section">
+                <div class="section-header">
+                    <h2>Crop Management</h2>
+                    <button id="addCropBtn" class="btn btn-primary">
+                        <i class="fas fa-plus"></i> Add New Crop
+                    </button>
+                </div>
+                
+                <div class="crops-grid" id="cropsGrid">
+                    <p>Loading crops...</p>
+                </div>
+            </section>
+
+            <!-- Farmers Section -->
+            <section id="farmers" class="section">
+                <div class="section-header">
+                    <h2>Farmer Management</h2>
+                    <button id="addFarmerBtn" class="btn btn-primary">
+                        <i class="fas fa-plus"></i> Add New Farmer
+                    </button>
+                </div>
+                
+                <div class="farmers-grid" id="farmersGrid">
+                    <p>Loading farmers...</p>
+                </div>
+            </section>
+
+            <!-- Weather Section -->
+            <section id="weather" class="section">
+                <h2>Weather Information</h2>
+                <div class="weather-container">
+                    <div class="current-weather" id="currentWeather">
+                        <p>Loading weather...</p>
+                    </div>
+                    <div class="weather-forecast" id="weatherForecast">
+                        <h3>3-Day Forecast</h3>
+                        <div class="forecast-grid" id="forecastGrid">
+                            <p>Loading forecast...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modals -->
+    <!-- Add Crop Modal -->
+    <div id="cropModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="cropModalTitle">Add New Crop</h3>
+                <span class="close" id="closeCropModal">&times;</span>
+            </div>
+            <form id="cropForm">
+                <div class="form-group">
+                    <label for="cropName">Crop Name: *</label>
+                    <input type="text" id="cropName" required placeholder="e.g., Wheat, Rice, Corn">
+                </div>
+                <div class="form-group">
+                    <label for="cropVariety">Variety:</label>
+                    <input type="text" id="cropVariety" placeholder="e.g., Winter Wheat, Basmati Rice">
+                </div>
+                <div class="form-group">
+                    <label for="cropSeason">Season: *</label>
+                    <select id="cropSeason" required>
+                        <option value="">Select Season</option>
+                        <option value="Spring">Spring</option>
+                        <option value="Summer">Summer</option>
+                        <option value="Monsoon">Monsoon</option>
+                        <option value="Winter">Winter</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="plantingDate">Planting Date: *</label>
+                    <input type="date" id="plantingDate" required>
+                </div>
+                <div class="form-group">
+                    <label for="harvestDate">Expected Harvest Date: *</label>
+                    <input type="date" id="harvestDate" required>
+                </div>
+                <div class="form-group">
+                    <label for="cropArea">Area: *</label>
+                    <input type="text" id="cropArea" placeholder="e.g., 50 acres" required>
+                </div>
+                <div class="form-group">
+                    <label for="cropFarmer">Farmer: *</label>
+                    <input type="text" id="cropFarmer" required placeholder="Farmer name">
+                </div>
+                <div class="form-group">
+                    <label for="cropStatus">Status:</label>
+                    <select id="cropStatus">
+                        <option value="Planted">Planted</option>
+                        <option value="Growing">Growing</option>
+                        <option value="Ready">Ready for Harvest</option>
+                        <option value="Harvested">Harvested</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="cropYield">Expected Yield:</label>
+                    <input type="text" id="cropYield" placeholder="e.g., 2000 kg/acre">
+                </div>
+                <div class="form-group">
+                    <label for="cropNotes">Notes:</label>
+                    <textarea id="cropNotes" rows="3" placeholder="Additional notes about the crop..."></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="button" id="cancelCrop" class="btn btn-secondary">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Save Crop</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Add Farmer Modal -->
+    <div id="farmerModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Add New Farmer</h3>
+                <span class="close" id="closeFarmerModal">&times;</span>
+            </div>
+            <form id="farmerForm">
+                <div class="form-group">
+                    <label for="farmerName">Full Name: *</label>
+                    <input type="text" id="farmerName" required placeholder="e.g., John Smith">
+                </div>
+                <div class="form-group">
+                    <label for="farmerEmail">Email: *</label>
+                    <input type="email" id="farmerEmail" required placeholder="farmer@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="farmerPhone">Phone: *</label>
+                    <input type="tel" id="farmerPhone" required placeholder="123-456-7890">
+                </div>
+                <div class="form-group">
+                    <label for="farmerLocation">Location: *</label>
+                    <input type="text" id="farmerLocation" required placeholder="City, State">
+                </div>
+                <div class="form-group">
+                    <label for="farmerAddress">Full Address:</label>
+                    <textarea id="farmerAddress" rows="2" placeholder="Street address, City, State, ZIP"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="farmerArea">Total Farm Area: *</label>
+                    <input type="text" id="farmerArea" placeholder="e.g., 100 acres" required>
+                </div>
+                <div class="form-group">
+                    <label for="farmerExperience">Years of Experience:</label>
+                    <input type="number" id="farmerExperience" placeholder="e.g., 15" min="0">
+                </div>
+                <div class="form-group">
+                    <label for="farmerSpecialty">Specialty Crops:</label>
+                    <input type="text" id="farmerSpecialty" placeholder="e.g., Wheat, Corn, Soybeans">
+                </div>
+                <div class="form-group">
+                    <label for="farmerNotes">Additional Notes:</label>
+                    <textarea id="farmerNotes" rows="3" placeholder="Any additional information about the farmer..."></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="button" id="cancelFarmer" class="btn btn-secondary">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Save Farmer</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
